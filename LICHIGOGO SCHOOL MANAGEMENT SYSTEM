@@ -1,0 +1,1031 @@
+HTML CODE
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LICHIGOGO High School | E-Learning Management System</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body data-theme="light"> 
+    
+    <header class="main-header">
+        <div class="container header-grid">
+            <a href="#" class="logo">LICHIGOGO High School LMS</a>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#science">Natural Science</a></li>
+                    <li><a href="#social">Social Science</a></li>
+                    <li><a href="#" class="cta-button">Login / Register</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="home">
+        <div class="container">
+            <section class="hero-section">
+                <h1>Academic Excellence, Online Access</h1>
+                <p>LICHIGOGO High School's digital learning platform for Natural and Social Sciences.</p>
+                <a href="#courses" class="cta-primary">Explore Subjects</a>
+            </section>
+
+            <section class="carousel-section">
+                <h2>Featured Study Paths</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide"><img src="https://via.placeholder.com/800x400/5A177C/ffffff?text=Advanced+Mathematics" alt="Math Course"></div>
+                        <div class="carousel-slide"><img src="https://via.placeholder.com/800x400/28a745/ffffff?text=Principles+of+Biology" alt="Biology Course"></div>
+                        <div class="carousel-slide"><img src="https://via.placeholder.com/800x400/ffc107/333333?text=World+History" alt="History Course"></div>
+                    </div>
+                    <button class="carousel-button prev" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-button next" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </section>
+
+            <section class="stats-section">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="2500">0</div>
+                    <p class="stat-label">Enrolled Students</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <p class="stat-label">Certified Instructors</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="12">0</div>
+                    <p class="stat-label">High School Subjects</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0%</div>
+                    <p class="stat-label">Success Rate</p>
+                </div>
+            </section>
+
+
+            <section id="courses">
+                <h2 style="text-align: center; color: var(--primary-color);">Our Subjects</h2>
+
+                <h3 id="science">Natural Science Stream</h3>
+                <div class="main-content-grid">
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/007bff/ffffff?text=Biology+Lab" alt="Biology Course">
+                        <h3>Biology</h3>
+                        <p>In-depth study of cellular structure, genetics, and ecology.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/dc3545/ffffff?text=Chemistry+Concepts" alt="Chemistry Course">
+                        <h3>Chemistry</h3>
+                        <p>Mastering atomic theory, chemical reactions, and organic chemistry.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/ffc107/333333?text=English+Grammar" alt="English Course">
+                        <h3>English (Natural Science)</h3>
+                        <p>Technical reading, scientific writing, and communication skills.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/28a745/ffffff?text=ICT+Programming" alt="ICT Course">
+                        <h3>ICT (Information & Comm. Tech)</h3>
+                        <p>Introduction to programming, databases, and digital literacy.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/6c757d/ffffff?text=Mathematics" alt="Mathematics Course">
+                        <h3>Mathematics (Natural Science)</h3>
+                        <p>Advanced topics in Calculus, Statistics, and Discrete Math.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/17a2b8/ffffff?text=Physics+Mechanics" alt="Physics Course">
+                        <h3>Physics</h3>
+                        <p>Exploration of mechanics, thermodynamics, and electromagnetism.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                </div>
+
+                <h3 id="social" style="margin-top: 2rem;">Social Science Stream</h3>
+                <div class="main-content-grid">
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/fd7e14/ffffff?text=Economics+Market" alt="Economics Course">
+                        <h3>Economics</h3>
+                        <p>Understanding macro and microeconomic principles and global markets.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/6f42c1/ffffff?text=History+Timeline" alt="History Course">
+                        <h3>History</h3>
+                        <p>Global and regional historical analysis from ancient to modern times.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/e83e8c/ffffff?text=English+Literature" alt="English Course">
+                        <h3>English (Social Science)</h3>
+                        <p>Critical analysis, literature review, and persuasive writing.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                    <article class="course-card">
+                        <img src="https://via.placeholder.com/400x250/20c997/ffffff?text=Mathematics+Stats" alt="Mathematics (Social Science) Course">
+                        <h3>Mathematics (Social Science)</h3>
+                        <p>Focus on statistics, linear algebra, and financial math.</p>
+                        <a href="#" class="cta-secondary">Start Learning</a>
+                    </article>
+                </div>
+            </section>
+
+            <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i> Enable Dark Mode
+            </button>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>LICHIGOGO High School LMS</h4>
+                <p>Committed to quality online education and professional growth.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Academic Links</h4>
+                <ul>
+                    <li><a href="#science">Natural Science</a></li>
+                    <li><a href="#social">Social Science</a></li>
+                    <li><a href="#">School Calendar</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <p>Email: info@lichigogo.edu</p>
+                <p>Follow us on <a href="#">Social Media</a></p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2024 LICHIGOGO High School E-Learning. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal" aria-modal="true" role="dialog" aria-labelledby="login-title" hidden>
+        <div class="modal-content">
+            <span class="close-button" data-modal="login-modal">&times;</span>
+            <h2 id="login-title">Student Login</h2>
+            <form class="auth-form">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="cta-primary">Log In</button>
+                <a href="#" class="forgot-link">Forgot Password?</a>
+                <p class="switch-auth">Need an account? <a href="#" id="show-register-link">Register Here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div id="register-modal" class="modal" aria-modal="true" role="dialog" aria-labelledby="register-title" hidden>
+        <div class="modal-content">
+            <span class="close-button" data-modal="register-modal">&times;</span>
+            <h2 id="register-title">New Student Registration</h2>
+            <form class="auth-form">
+                <div class="input-group">
+                    <i class="fas fa-user-circle"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="School Email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Create Password" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+                <button type="submit" class="cta-primary">Register Account</button>
+                <p class="switch-auth">Already have an account? <a href="#" id="show-login-link">Log In Here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+STYLE.CSS
+
+.webkit-scrollbar {
+    width: 8px; 
+}
+
+.webkit-scrollbar-track {
+    background: var(--card-background);
+}
+
+.webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+.webkit-scrollbar-thumb:hover {
+    background: var(--secondary-color);
+}
+
+
+.root {
+    --primary-color: #5A177C;
+    --secondary-color: #FF6B6B; 
+    --text-color: #333;
+    --background-color: #FFFFFF;
+    --card-background: #F4F4F9;
+    --border-color: #E0E0E0;
+    --font-family: 'Roboto', sans-serif;
+}
+
+
+body[data-theme="dark"] {
+    --primary-color: #9C77E0; 
+    --secondary-color: #FF9B9B;
+    --text-color: #F8F9FA;
+    --background-color: #121212; 
+    --card-background: #1E1E1E;
+    --border-color: #333333;
+}
+
+body[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: #1A1A2E; /* Darker track */
+}
+
+body[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+}
+
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.main-header {
+    background-color: var(--card-background);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.main-nav {
+    display: none; 
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--card-background);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.main-nav.is-open {
+    display: block;
+}
+
+.main-nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+.main-nav ul li a {
+    display: block;
+    padding: 1rem 0;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-toggle {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+
+main {
+    padding: 2rem 0;
+}
+
+.hero-section {
+    padding: 2rem 0;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.cta-primary, .cta-secondary {
+    display: inline-block;
+    padding: 0.75rem 1.75rem;
+    margin-top: 1.5rem;
+    border-radius: 25px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.2s;
+    text-transform: uppercase;
+}
+
+.cta-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.cta-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.cta-primary:hover, .cta-secondary:hover {
+    transform: translateY(-2px);
+}
+
+h3 {
+    color: var(--primary-color);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+}
+
+
+.main-content-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 1.5rem;
+    padding-top: 1rem;
+}
+
+.course-card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+    transition: box-shadow 0.3s;
+}
+
+.course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.course-card h3 {
+    padding: 1rem 1rem 0;
+    margin-top: 0;
+    border-bottom: none;
+    color: var(--primary-color);
+}
+
+.course-card p {
+    padding: 0 1rem;
+    font-size: 0.95rem;
+}
+
+.course-card .cta-secondary {
+    display: block;
+    text-align: center;
+    margin: 1rem;
+    width: calc(100% - 2rem);
+}
+
+
+.main-footer {
+    background-color: #222;
+    color: #CCC;
+    padding: 2rem 0 1rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Stacked on mobile */
+    gap: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #444;
+}
+
+.footer-col h4 {
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: #CCC;
+    display: block;
+    padding: 0.3rem 0;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.8rem;
+    padding-top: 1rem;
+    color: #AAA;
+}
+
+
+@media (min-width: 768px) {
+    .container {
+        width: 85%;
+        max-width: 1200px;
+        padding: 1rem 0;
+    }
+
+    /* Header/Navigation */
+    .nav-toggle {
+        display: none; 
+    }
+
+    .main-nav {
+        display: block; 
+        position: static;
+        width: auto;
+        box-shadow: none;
+    }
+    
+    .main-nav ul {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .main-nav ul li a {
+        border-bottom: none;
+        padding: 0.5rem 0;
+    }
+
+    /* **CSS Grid for Course Cards (Desktop: 3 columns)** */
+    .main-content-grid {
+        grid-template-columns: repeat(3, 1fr); /* Three columns on larger screens */
+    }
+    
+    /* Footer Grid */
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+#theme-toggle {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    margin-top: 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: var(--secondary-color);
+}
+
+
+.carousel-section {
+    margin-bottom: 3rem;
+}
+
+.carousel-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.3s ease-out;
+}
+
+.carousel-slide {
+    min-width: 100%; 
+    flex-shrink: 0;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 1rem 0.5rem;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 1.5rem;
+    transition: background 0.3s;
+}
+
+.carousel-button:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-button.prev {
+    left: 0;
+    border-radius: 0 5px 5px 0;
+}
+
+.carousel-button.next {
+    right: 0;
+    border-radius: 5px 0 0 5px;
+}
+
+
+/*  Login/Register Modal Styling 
+
+
+.modal {
+    position: fixed;
+    z-index: 200; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal-content {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 5% auto;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Modal Close Button */
+.close-button {
+    color: var(--primary-color);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: var(--secondary-color);
+}
+
+/* Form Styling */
+.modal-content h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 0.75rem;
+    background-color: var(--card-background);
+}
+
+.input-group i {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-color);
+    width: 100%;
+    padding: 0;
+    font-size: 1rem;
+}
+
+.auth-form .cta-primary {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 1rem;
+}
+
+.forgot-link {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+}
+
+.switch-auth {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    color: var(--text-color);
+}
+
+.switch-auth a {
+    font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Dark Theme Adjustments for Modals */
+body[data-theme="dark"] .input-group {
+    border-color: #444;
+    background-color: #2A2A2A;
+}
+
+body[data-theme="dark"] .modal-content {
+    background-color: #1E1E1E;
+}
+
+
+/* ========================================================= */
+/* 9. Animated Statistics Styling */
+/* ========================================================= */
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on mobile */
+    gap: 1.5rem;
+    padding: 3rem 0;
+    text-align: center;
+    background-color: var(--card-background); /* Highlighted background */
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+@media (min-width: 768px) {
+    .stats-section {
+        grid-template-columns: repeat(4, 1fr); /* 4 columns on desktop */
+    }
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.2rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+
+SCRIPT.JS
+
+
+const navToggle = document.querySelector('.nav-toggle');
+const mainNav = document.getElementById('main-nav');
+
+navToggle.addEventListener('click', () => {
+    const isExpanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+    navToggle.setAttribute('aria-expanded', !isExpanded);
+    mainNav.classList.toggle('is-open');
+});
+
+
+// 2. Dark Theme Toggle Functionality
+
+const themeToggle = document.getElementById('theme-toggle');
+const body = document.body;
+
+// Function to set the theme (and save it to local storage)
+function setTheme(theme) {
+    body.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+    // Update button text/icon
+    const icon = theme === 'dark' ? 'sun' : 'moon';
+    const text = theme === 'dark' ? 'Disable Dark Mode' : 'Enable Dark Mode';
+    themeToggle.innerHTML = `<i class="fas fa-solid fa-${icon}"></i> ${text}`;
+}
+
+// Check for a saved theme on load, default to light
+const savedTheme = localStorage.getItem('theme') || 'light';
+setTheme(savedTheme);
+
+// Event listener for the theme button
+themeToggle.addEventListener('click', () => {
+    const currentTheme = body.getAttribute('data-theme');
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+    setTheme(newTheme);
+});
+
+
+
+// 3. High-Quality, Touch-Friendly Image Carousel
+
+const carouselTrack = document.querySelector('.carousel-track');
+const slides = Array.from(document.querySelectorAll('.carousel-slide'));
+const nextButton = document.querySelector('.carousel-button.next');
+const prevButton = document.querySelector('.carousel-button.prev');
+
+let currentSlideIndex = 0;
+let isDragging = false;
+let startPos = 0;
+let currentTranslate = 0;
+let prevTranslate = 0;
+
+if (carouselTrack && slides.length > 0) {
+    // Moves the track to the current slide position
+    const moveToSlide = (track, targetIndex) => {
+        const slideWidth = slides[0].offsetWidth;
+        currentTranslate = -targetIndex * slideWidth;
+        track.style.transform = `translateX(${currentTranslate}px)`;
+        currentSlideIndex = targetIndex;
+        prevTranslate = currentTranslate;
+    };
+    
+    // --- Button Navigation ---
+    prevButton.addEventListener('click', () => {
+        let newIndex = currentSlideIndex - 1;
+        if (newIndex < 0) newIndex = slides.length - 1; // Loop back
+        moveToSlide(carouselTrack, newIndex);
+    });
+
+    nextButton.addEventListener('click', () => {
+        let newIndex = currentSlideIndex + 1;
+        if (newIndex >= slides.length) newIndex = 0; // Loop forward
+        moveToSlide(carouselTrack, newIndex);
+    });
+    
+    // --- Touch/Mouse Event Handlers ---
+    const getPositionX = event => event.type.includes('mouse') ? event.pageX : event.touches[0].clientX;
+
+    const startDrag = (e) => {
+        isDragging = true;
+        startPos = getPositionX(e);
+        carouselTrack.style.transition = 'none'; 
+        document.body.style.cursor = 'grabbing';
+    };
+
+    const drag = (e) => {
+        if (!isDragging) return;
+        const currentPos = getPositionX(e);
+        const diff = currentPos - startPos;
+        currentTranslate = prevTranslate + diff;
+        carouselTrack.style.transform = `translateX(${currentTranslate}px)`;
+    };
+
+    const endDrag = () => {
+        if (!isDragging) return;
+        isDragging = false;
+        document.body.style.cursor = 'default';
+        carouselTrack.style.transition = 'transform 0.3s ease-out'; 
+
+        const slideWidth = slides[0].offsetWidth;
+        const movedBy = currentTranslate - prevTranslate;
+
+        if (movedBy < -slideWidth * 0.2) {
+            currentSlideIndex = Math.min(currentSlideIndex + 1, slides.length - 1);
+        } else if (movedBy > slideWidth * 0.2) {
+            currentSlideIndex = Math.max(currentSlideIndex - 1, 0);
+        }
+
+        moveToSlide(carouselTrack, currentSlideIndex);
+    };
+
+    // Attach drag listeners
+    carouselTrack.addEventListener('mousedown', startDrag);
+    carouselTrack.addEventListener('touchstart', startDrag);
+    carouselTrack.addEventListener('mousemove', drag);
+    carouselTrack.addEventListener('touchmove', drag);
+    carouselTrack.addEventListener('mouseup', endDrag);
+    carouselTrack.addEventListener('touchend', endDrag);
+    carouselTrack.addEventListener('mouseleave', endDrag); 
+    
+    // Recalculate slide position on window resize
+    window.addEventListener('resize', () => {
+        moveToSlide(carouselTrack, currentSlideIndex);
+    });
+    
+    // Initialize the carousel position
+    moveToSlide(carouselTrack, 0);
+}
+
+
+
+// 4. Modal and Authentication Flow
+
+const loginModal = document.getElementById('login-modal');
+const registerModal = document.getElementById('register-modal');
+const authLink = document.querySelector('.main-nav .cta-button'); 
+
+const showRegisterLink = document.getElementById('show-register-link');
+const showLoginLink = document.getElementById('show-login-link');
+
+const closeButtons = document.querySelectorAll('.close-button');
+
+// Function to open a specific modal
+const openModal = (modal) => {
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden'; 
+    const firstInput = modal.querySelector('input');
+    if (firstInput) {
+        firstInput.focus();
+    }
+};
+
+// Function to close a specific modal
+const closeModal = (modal) => {
+    modal.hidden = true;
+    document.body.style.overflow = 'auto';
+};
+
+//  Event Listeners for Opening/Closing Modals ---
+
+authLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    openModal(loginModal);
+});
+
+closeButtons.forEach(button => {
+    button.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = button.getAttribute('data-modal');
+        const targetModal = document.getElementById(targetId);
+        if (targetModal) {
+            closeModal(targetModal);
+        }
+    });
+});
+
+showRegisterLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    closeModal(loginModal);
+    openModal(registerModal);
+});
+
+showLoginLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    closeModal(registerModal);
+    openModal(loginModal);
+});
+
+window.addEventListener('click', (e) => {
+    if (e.target === loginModal) {
+        closeModal(loginModal);
+    }
+    if (e.target === registerModal) {
+        closeModal(registerModal);
+    }
+});
+
+
+
+// 5. Animated Statistics Counter
+
+const statNumbers = document.querySelectorAll('.stat-number');
+
+// Check if element is in viewport
+const isElementInViewport = (el) => {
+    const rect = el.getBoundingClientRect();
+    return (
+        rect.top >= 0 &&
+        rect.left >= 0 &&
+        rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+        rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+    );
+};
+
+// Function to animate the counter
+const animateCounter = (el) => {
+    const target = +el.getAttribute('data-target');
+    const isPercentage = el.textContent.includes('%');
+    let count = 0;
+    const increment = target / 200; // Speed of animation (200 steps)
+
+    const updateCount = () => {
+        if (count < target) {
+            count += increment;
+            let displayValue = Math.ceil(count);
+            el.textContent = displayValue + (isPercentage ? '%' : '');
+            requestAnimationFrame(updateCount);
+        } else {
+            el.textContent = target + (isPercentage ? '%' : '');
+        }
+    };
+
+    updateCount();
+};
+
+// Function to check and start animation on scroll
+const checkStatsAndAnimate = () => {
+    statNumbers.forEach(stat => {
+        if (isElementInViewport(stat) && !stat.classList.contains('animated')) {
+            animateCounter(stat);
+            stat.classList.add('animated'); // Mark as animated
+        }
+    });
+};
+
+// Listen for scroll events
+window.addEventListener('scroll', checkStatsAndAnimate);
+// Run once on load in case the stats are immediately visible
+document.addEventListener('DOMContentLoaded', checkStatsAndAnimate);
+
+
+
